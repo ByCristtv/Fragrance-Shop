@@ -1,4 +1,3 @@
-import React from 'react'
 import { useState, useEffect } from 'react';
 import { FiChevronLeft, FiChevronRight, FiHeart, FiStar, FiShoppingCart } from 'react-icons/fi';
 import i1 from '../assets/i1.jpg'
